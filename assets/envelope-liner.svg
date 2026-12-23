@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <rect width="60" height="60" fill="#fff3f6" />
+  <circle cx="15" cy="15" r="2.2" fill="#ffd1df" />
+  <circle cx="45" cy="45" r="2.2" fill="#e6d7fa" />
+  <path d="M45 14 C45 12, 48 12, 48 14 C48 12, 51 12, 51 14 C51 17, 48 19.5, 48 19.5 C48 19.5, 45 17, 45 14 Z" fill="#ffb8ce" opacity="0.7" />
+  <path d="M12 44 C12 42, 15 42, 15 44 C15 42, 18 42, 18 44 C18 47, 15 49.5, 15 49.5 C15 49.5, 12 47, 12 44 Z" fill="#ffd8c4" opacity="0.8" />
+</svg>

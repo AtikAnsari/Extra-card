@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muskan-Sorry-Card | A Little Something for You 💗</title>
+  <meta name="description" content="A handmade pastel digital apology card for Muskan." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient pastel background & lightweight particle layers -->
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-pink"></span>
+    <span class="orb orb-lavender"></span>
+    <span class="orb orb-peach"></span>
+  </div>
+  <div id="floating-hearts-layer" class="particle-layer" aria-hidden="true"></div>
+  <div id="falling-hearts-layer" class="particle-layer" aria-hidden="true"></div>
+  <div id="sparkles-layer" class="particle-layer" aria-hidden="true"></div>
+  <div id="burst-layer" class="particle-layer burst-layer" aria-hidden="true"></div>
+
+  <main class="stage-wrapper">
+    <!-- STAGE 1: Closed Envelope Experience -->
+    <section id="envelope-stage" class="envelope-stage is-visible" aria-label="Closed apology card envelope">
+      <p class="envelope-greeting">A Little Something for You, Muskan 💗</p>
+
+      <div
+        id="envelope-trigger"
+        class="envelope-container"
+        role="button"
+        tabindex="0"
+        aria-label="Open Your Card"
+      >
+        <div class="envelope-shadow"></div>
+
+        <div class="envelope">
+          <!-- Back panel & patterned inner liner -->
+          <div class="envelope-back"></div>
+
+          <!-- Inner folded card preview that slides upward on open -->
+          <div class="envelope-card-peek" aria-hidden="true">
+            <div class="peek-inner">
+              <span class="peek-heart">💗</span>
+              <span class="peek-lines">
+                <span></span>
+                <span></span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Side & bottom folded pocket flaps -->
+          <div class="envelope-flap-left"></div>
+          <div class="envelope-flap-right"></div>
+          <div class="envelope-flap-bottom"></div>
+
+          <!-- Top flap (animates open in 3D) -->
+          <div class="envelope-flap-top">
+            <div class="flap-front"></div>
+            <div class="flap-back"></div>
+          </div>
+
+          <!-- Cute pink heart seal -->
+          <div class="heart-seal" aria-hidden="true">
+            <img src="assets/heart-seal.svg" alt="" class="heart-seal-img" />
+          </div>
+        </div>
+      </div>
+
+      <button id="open-card-btn" type="button" class="btn btn-primary glow-btn">
+        <span class="btn-heart" aria-hidden="true">💌</span>
+        <span>Open Your Card</span>
+      </button>
+    </section>
+
+    <!-- STAGE 2: 3D Unfolding Apology Card -->
+    <section
+      id="card-stage"
+      class="card-stage"
+      aria-label="Apology card for Muskan"
+      aria-hidden="true"
+    >
+      <div class="card-perspective">
+        <article id="apology-card" class="apology-card">
+          <!-- 3D Unfolding Top Cover Leaf (flips open smoothly on reveal) -->
+          <div class="card-unfold-cover" aria-hidden="true">
+            <div class="cover-face cover-front">
+              <div class="cover-badge">
+                <span class="bouncing-heart">💗</span>
+                <p class="cover-label">For Muskan</p>
+              </div>
+            </div>
+            <div class="cover-face cover-inside"></div>
+          </div>
+
+          <!-- Main Handmade Card Surface -->
+          <div class="card-inner">
+            <div class="card-stitched-frame" aria-hidden="true"></div>
+
+            <!-- Decorative pastel floral corner assets -->
+            <img
+              src="assets/blossom-corner.svg"
+              alt=""
+              class="corner-blossom corner-top-left"
+              aria-hidden="true"
+            />
+            <img
+              src="assets/blossom-corner.svg"
+              alt=""
+              class="corner-blossom corner-bottom-right"
+              aria-hidden="true"
+            />
+
+            <!-- Cute bouncing heart topper -->
+            <div class="card-top-ornament" aria-hidden="true">
+              <span class="ornament-line"></span>
+              <span class="bouncing-heart heart-emblem">💖</span>
+              <span class="ornament-line"></span>
+            </div>
+
+            <!-- Exact Apology Message -->
+            <header class="card-header reveal-item" style="--delay: 0.10s">
+              <h1 class="card-title">A Little Sorry, <span class="nowrap">Muskan ❤️</span></h1>
+            </header>
+
+            <div class="card-body">
+              <p class="reveal-item" style="--delay: 0.22s">
+                Sometimes, a little sorry carries a lot of care.
+              </p>
+
+              <p class="reveal-item" style="--delay: 0.34s">
+                If anything has made your heart feel heavy, I sincerely hope this little note brings a smile to your face.
+              </p>
+
+              <p class="reveal-item" style="--delay: 0.46s">
+                You deserve kindness, happiness and all the beautiful things life has to offer.
+              </p>
+
+              <p class="reveal-item" style="--delay: 0.58s">
+                I never want you to lose that beautiful smile of yours. May your days be filled with laughter, your heart with peace, and your life with countless reasons to be happy.
+              </p>
+
+              <p class="reveal-item soft-emphasis" style="--delay: 0.70s">
+                So here's a little sorry and one tiny request...
+              </p>
+
+              <p class="reveal-item highlight-wish" style="--delay: 0.82s">
+                Please keep smiling, Muskan. You look beautiful when you're happy. 🌸
+              </p>
+            </div>
+
+            <footer class="card-signature reveal-item" style="--delay: 0.94s">
+              <p class="sign-off">With lots of care,</p>
+              <p class="sender-name">Atik ❤️</p>
+            </footer>
+
+            <!-- Interactive Buttons -->
+            <div class="card-actions reveal-item" style="--delay: 1.04s">
+              <button id="smile-btn" type="button" class="btn btn-smile glow-btn">
+                One More Smile? 😊
+              </button>
+            </div>
+
+            <!-- Interactive Response Messages -->
+            <div class="reaction-area" aria-live="polite">
+              <p id="smile-message" class="reaction-pill reaction-smile" hidden>
+                There it is! That's the smile I wished to see. 🌸
+              </p>
+            </div>
+
+            <!-- Replay Envelope Button -->
+            <div class="replay-wrapper reveal-item" style="--delay: 1.14s">
+              <button id="replay-btn" type="button" class="btn-replay">
+                <span aria-hidden="true">↺</span>
+                <span>Replay Envelope 💌</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
